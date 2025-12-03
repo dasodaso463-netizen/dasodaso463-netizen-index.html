@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snap Pixel Active</title>
+
+    <!-- Snap Pixel Code -->
+    <script type="text/javascript">
+        (function(e, t, n) {
+            if (e.snaptr) return;
+            var a = e.snaptr = function() {
+                a.handleRequest
+                    ? a.handleRequest.apply(a, arguments)
+                    : a.queue.push(arguments);
+            };
+            a.queue = [];
+
+            var s = "script",
+                r = t.createElement(s);
+            r.async = true;
+            r.src = n;
+
+            var u = t.getElementsByTagName(s)[0];
+            u.parentNode.insertBefore(r, u);
+        })(
+            window,
+            document,
+            "https://sc-static.net/scevent.min.js"
+        );
+
+        snaptr("init", "dde101b3-523f-4e7c-bdf4-8160d15c14c2", {});
+        snaptr("track", "PAGE_VIEW");
+    </script>
+    <!-- End Snap Pixel Code -->
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+            background: #f5f7fa;
+            color: #2d3640;
+            margin: 0;
+            padding: 60px 20px;
+        }
+
+        .container {
+            background: #ffffff;
+            max-width: 600px;
+            margin: auto;
+            padding: 50px 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 26px;
+            margin-bottom: 10px;
+            color: #1a1f24;
+            font-weight: 600;
+        }
+
+        p {
+            font-size: 15px;
+            margin-top: 10px;
+            line-height: 1.6;
+            color: #4e5c68;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 6px 14px;
+            background: #e8eef4;
+            border-radius: 50px;
+            font-size: 14px;
+            margin-top: 15px;
+            color: #345;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Snap Pixel Installed</h1>
+        <p>Your Snap Pixel is now successfully active on this page.</p>
+        <p>Tracking event: <span class="tag">PAGE_VIEW</span></p>
+    </div>
+</body>
+
+</html>
